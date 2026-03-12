@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>Loving Homes Dog Hotel</title>
+
+<style>
+body{
+  font-family: Arial;
+  margin:0;
+  background:#f4fff6;
+}
+
+/* الهيدر */
+header{
+  background:#00460c;
+  color:white;
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.logo-box{
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+.logo-box img{
+  width:60px;
+  height:60px;
+}
+
+.logo-box h1{
+  margin:0;
+  font-size:32px;
+}
+
+nav{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-size:18px;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#00ff6a;
+}
+
+/* قسم الترحيب */
+.hero{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h2{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:20px;
+  margin-bottom:40px;
+  color:#555;
+}
+
+/* زر الحجز */
+.btn{
+  display:inline-block;
+  background:#00c853;
+  color:white;
+  padding:15px 35px;
+  font-size:20px;
+  border-radius:8px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#00ff6a;
+  transform:scale(1.1);
+}
+
+/* قسم الخدمات مع خلفية */
+.services-section{
+  padding:60px 40px;
+  background:
+    linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)),
+    url("background.jpg");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+
+/* كرت الخدمة */
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 10px 25px rgba(0,255,106,0.5);
+}
+
+.card h3{
+  margin-bottom:10px;
+}
+
+/* الفوتر */
+footer{
+  background:#2c3e50;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <div class="logo-box">
+    <img src="dog.png" alt="logo">
+    <h1>Loving Homes</h1>
+  </div>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="pages/services.html">الخدمات</a>
+    <a href="pages/gallery.html">المعرض</a>
+    <a href="pages/packages.html">الحزم</a>
+    <a href="pages/booking.html">الحجز</a>
+    <a href="pages/contact.html">التواصل</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>فندق Loving Homes للكلاب 🐶</h2>
+  <p>
+    أفضل رعاية وراحة لحيوانك الأليف  
+    نحن نوفر بيئة آمنة وممتعة لكل الكلاب.
+  </p>
+
+  <a class="btn" href="pages/booking.html">احجز الآن</a>
+</div>
+
+<section class="services-section">
+  <h2 style="text-align:center;margin-bottom:40px">خدماتنا</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>إقامة مريحة</h3>
+      <p>
+        نوفر غرفًا نظيفة ومريحة لكل كلب مع أسرّة مريحة وبيئة هادئة
+        تجعل حيوانك الأليف يشعر وكأنه في منزله تمامًا.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>تغذية صحية</h3>
+      <p>
+        نقدم وجبات غذائية صحية ومتوازنة يوميًا بإشراف متخصصين
+        للحفاظ على صحة الكلب ونشاطه طوال فترة الإقامة.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>مساحة لعب</h3>
+      <p>
+        ساحة لعب واسعة وآمنة تتيح للكلاب الجري واللعب
+        والتفاعل مع باقي الحيوانات بطريقة ممتعة ومليئة بالطاقة.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>رعاية بيطرية</h3>
+      <p>
+        متابعة صحية مستمرة من قبل فريق مختص لضمان سلامة
+        وصحة الحيوانات الأليفة طوال فترة وجودها في الفندق.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© Loving Homes Dog Hotel</p>
+</footer>
+
+</body>
+</html>

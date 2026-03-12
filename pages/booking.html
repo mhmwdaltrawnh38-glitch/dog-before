@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>حجز إقامة</title>
+
+<style>
+
+body{
+background:#f4fff6;
+font-family:Arial;
+margin:0;
+}
+
+/* الهيدر */
+
+header{
+background:#107600;
+color:white;
+padding:25px;
+text-align:center;
+font-size:22px;
+}
+
+/* القسم */
+
+section{
+padding:60px;
+display:flex;
+justify-content:center;
+}
+
+/* الفورم */
+
+form{
+background:white;
+padding:35px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+width:420px;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+form h2{
+text-align:center;
+margin-bottom:10px;
+}
+
+/* الحقول */
+
+input,select,textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+font-size:16px;
+transition:0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+border-color:#00c853;
+outline:none;
+box-shadow:0 0 8px rgba(0,200,83,0.4);
+}
+
+/* الزر */
+
+button{
+background:#00c853;
+color:white;
+border:none;
+padding:14px;
+font-size:17px;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+background:#00ff6a;
+transform:scale(1.05);
+}
+
+/* الفوتر */
+
+footer{
+margin-top:40px;
+background:#065100;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>حجز إقامة للكلب 🐶</h1>
+
+</header>
+
+
+
+<section>
+
+<form onsubmit="return sendWhatsApp()">
+
+<h2>نموذج الحجز</h2>
+
+<input id="name" type="text" placeholder="الاسم الكامل" required>
+
+<input id="phone" type="tel" placeholder="رقم الهاتف" required>
+
+<select id="package" required>
+
+<option value="">اختر الحزمة</option>
+<option value="يومية">الحزمة اليومية</option>
+<option value="أسبوعية">الحزمة الأسبوعية</option>
+<option value="شهرية">الحزمة الشهرية</option>
+
+</select>
+
+<input id="date" type="date" required>
+
+<textarea id="notes" placeholder="ملاحظات إضافية"></textarea>
+
+<button type="submit">إرسال الحجز عبر واتساب</button>
+
+</form>
+
+</section>
+
+
+
+<footer>
+
+<p>© Loving Homes Dog Hotel</p>
+
+</footer>
+
+
+
+<script>
+
+function sendWhatsApp(){
+
+let name = document.getElementById("name").value;
+let phone = document.getElementById("phone").value;
+let pack = document.getElementById("package").value;
+let date = document.getElementById("date").value;
+let notes = document.getElementById("notes").value;
+
+let message =
+"طلب حجز جديد في فندق الكلاب 🐶%0A%0A" +
+"الاسم: " + name + "%0A" +
+"الهاتف: " + phone + "%0A" +
+"الحزمة: " + pack + "%0A" +
+"التاريخ: " + date + "%0A" +
+"ملاحظات: " + notes;
+
+let url =
+"https://wa.me/962792879719?text=" + message;
+
+window.open(url, "_blank");
+
+return false;
+
+}
+
+</script>
+
+</body>
+</html>

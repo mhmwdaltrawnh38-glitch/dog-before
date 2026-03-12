@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Dog Hotel Gallery</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f5f5f5;
+margin:0;
+text-align:center;
+}
+
+/* الهيدر */
+
+header{
+background:#006402;
+color:white;
+padding:20px;
+font-size:28px;
+}
+
+/* المعرض */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+padding:40px;
+}
+
+/* الكارد */
+
+.card{
+background:white;
+padding:15px;
+border-radius:15px;
+position:relative;
+transition:0.3s;
+}
+
+/* صورة */
+
+.card img{
+width:100%;
+border-radius:12px;
+transition:0.3s;
+cursor:pointer;
+}
+
+/* تأثير الماوس */
+
+.card:hover{
+transform:scale(1.08);
+box-shadow:0 0 20px #00ff6a;
+}
+
+/* اطار آثار اقدام الكلاب */
+
+.card::before{
+content:"🐾 🐾 🐾";
+position:absolute;
+top:-15px;
+left:10px;
+font-size:18px;
+}
+
+.card::after{
+content:"🐾 🐾 🐾";
+position:absolute;
+bottom:-15px;
+right:10px;
+font-size:18px;
+}
+
+/* الفوتر */
+
+footer{
+background:#006b05;
+color:white;
+padding:15px;
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>معرض Dog Hotel 🐶</header>
+
+<section class="gallery">
+
+<div class="card">
+<img src="../assets/images/1.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/2.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/3.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/4.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/5.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/6.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/7.jpg">
+</div>
+
+<div class="card">
+<img src="../assets/images/8.jpg">
+</div>
+
+</section>
+
+<footer>Dog Hotel © 2026</footer>
+
+</body>
+</html>
